@@ -1,20 +1,20 @@
 {
-  "name": "fuzzysearch",
-  "package": "fuzzysearch",
-  "version": "1.0.0",
-  "title": "مكتبة fuzzysearch — مكتبة fuzzysearch للغة APL للغة APL",
-  "description": "مكتبة fuzzysearch للغة APL. كلمات عربية للغة APL تلف حزمة fuzzysearch.",
-  "entry": "fuzzysearch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fuzzysearch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fuzzysearch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fuzzysearch"
+ "name": "fuzzysearch",
+ "package": "fuzzysearch",
+ "version": "1.0.0",
+ "title": "مكتبة fuzzysearch للغة APL",
+ "description": "مكتبة fuzzysearch للغة APL. كلمات عربية للغة APL تلف حزمة fuzzysearch.",
+ "entry": "fuzzysearch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fuzzysearch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fuzzysearch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fuzzysearch"
 }

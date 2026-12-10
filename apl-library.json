@@ -3,7 +3,7 @@
  "package": "fuzzysearch",
  "version": "1.0.0",
  "title": "مكتبة fuzzysearch للغة APL",
- "description": "مكتبة fuzzysearch للغة APL. كلمات عربية للغة APL تلف حزمة fuzzysearch.",
+ "description": "إيجاد تطابقات تقريبية في النصوص بأسماء عربية: في السلاسل وفي الملفات.",
  "entry": "fuzzysearch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
